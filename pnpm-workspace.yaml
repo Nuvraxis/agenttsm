@@ -3,25 +3,25 @@ packages:
   - examples/*
 
 catalog:
-  "@anthropic-ai/sdk": 1.2.0
-  "@biomejs/biome": 2.6.2
+  "@anthropic-ai/sdk": 1.14.0
+  "@biomejs/biome": 2.6.9
   "@changesets/cli": 3.0.3
-  "@hono/node-server": 2.1.5
+  "@hono/node-server": 2.1.11
   "@opentelemetry/api": 1.10.0
   "@opentelemetry/sdk-trace-base": 2.12.0
-  "@types/node": 26.6.5
+  "@types/node": 26.6.11
   "@types/pg": 8.23.1
-  "@types/react": 19.3.0
+  "@types/react": 19.3.3
   "@types/react-dom": 19.3.0
-  "@vitest/coverage-v8": 5.0.5
-  hono: 4.13.13
-  next: 16.4.3
+  "@vitest/coverage-v8": 5.1.2
+  hono: 4.13.23
+  next: 16.4.6
   pg: 8.23.1
   react: 19.3.1
   react-dom: 19.3.1
-  tsdown: 0.23.2
+  tsdown: 0.23.7
   typescript: 7.0.2
-  vitest: 5.0.5
+  vitest: 5.1.2
 
 minimumReleaseAge: 1440
 trustPolicy: no-downgrade
